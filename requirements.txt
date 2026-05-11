@@ -1,0 +1,8 @@
+streamlit
+pymupdf
+scikit-learn
+sentence-transformers
+spacy
+google-genai
+groq
+python-dotenv
