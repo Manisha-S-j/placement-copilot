@@ -58,15 +58,8 @@ streamlit run app.py
 ```
 
 ## 📁 Project Structure
-placement_copilot/
-├── app.py                  # Main Streamlit UI (4-tab structure)
-├── resume_parser.py        # PDF extraction + skill credibility
-├── matcher.py              # TF-IDF + cosine similarity engine
-├── question_generator.py   # Groq AI interview questions + feedback
-├── skills_data.py          # Skills taxonomy (NLP lexicon)
-├── requirements.txt        # Dependencies
-└── .streamlit/
-└── config.toml         # Dark theme configuration
+<img width="720" height="281" alt="image" src="https://github.com/user-attachments/assets/4d8cc413-1aef-4d79-b987-c71d32831a40" />
+
 
 ## 🌐 Live Demo
 👉 https://placement-copilot-kb4h3vobjx5bmvef9mezpc.streamlit.app/
