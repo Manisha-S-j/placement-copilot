@@ -68,6 +68,9 @@ placement_copilot/
 └── .streamlit/
 └── config.toml         # Dark theme configuration
 
+## 🌐 Live Demo
+👉 https://placement-copilot-kb4h3vobjx5bmvef9mezpc.streamlit.app/
+
 ## 👨‍💻 Built By
 
 Final Year B.Tech Student — AI + Cloud Computing Internship Project
